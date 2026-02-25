@@ -1,0 +1,32 @@
+{
+  "crop_profiles": {
+    "Rice": { "baseYield": 4.5, "optimalRain": 1200, "optimalTemp": 27, "n": 120, "p": 60, "k": 60 },
+    "Wheat": { "baseYield": 3.8, "optimalRain": 650, "optimalTemp": 22, "n": 100, "p": 50, "k": 40 },
+    "Maize": { "baseYield": 5.0, "optimalRain": 700, "optimalTemp": 26, "n": 130, "p": 55, "k": 45 },
+    "Sugarcane": { "baseYield": 65.0, "optimalRain": 1400, "optimalTemp": 29, "n": 180, "p": 80, "k": 120 },
+    "Cotton": { "baseYield": 2.1, "optimalRain": 750, "optimalTemp": 30, "n": 110, "p": 45, "k": 55 },
+    "Potato": { "baseYield": 22.0, "optimalRain": 900, "optimalTemp": 20, "n": 150, "p": 70, "k": 140 },
+    "Soybean": { "baseYield": 2.8, "optimalRain": 800, "optimalTemp": 25, "n": 40, "p": 60, "k": 50 },
+    "Tomato": { "baseYield": 35.0, "optimalRain": 650, "optimalTemp": 24, "n": 140, "p": 80, "k": 180 },
+    "Onion": { "baseYield": 18.0, "optimalRain": 600, "optimalTemp": 23, "n": 110, "p": 60, "k": 90 },
+    "Chili": { "baseYield": 7.5, "optimalRain": 700, "optimalTemp": 26, "n": 120, "p": 70, "k": 140 },
+    "Groundnut": { "baseYield": 2.4, "optimalRain": 700, "optimalTemp": 27, "n": 45, "p": 55, "k": 45 },
+    "Banana": { "baseYield": 40.0, "optimalRain": 1300, "optimalTemp": 28, "n": 200, "p": 60, "k": 300 },
+    "Millet": { "baseYield": 2.2, "optimalRain": 500, "optimalTemp": 29, "n": 80, "p": 40, "k": 30 },
+    "Barley": { "baseYield": 3.3, "optimalRain": 550, "optimalTemp": 20, "n": 90, "p": 45, "k": 35 }
+  },
+  "fertilizer_guide": {
+    "nitrogen": ["Urea", "Ammonium Sulphate", "Calcium Ammonium Nitrate"],
+    "phosphorus": ["DAP (Diammonium Phosphate)", "SSP (Single Super Phosphate)"],
+    "potassium": ["MOP (Muriate of Potash)", "SOP (Sulphate of Potash)"],
+    "balanced": ["NPK 19-19-19", "Compost / Farmyard Manure"]
+  },
+  "fertilizer_class_to_products": {
+    "balanced": ["NPK 19-19-19", "Compost / Farmyard Manure"],
+    "nitrogen": ["Urea", "Ammonium Sulphate", "Calcium Ammonium Nitrate"],
+    "phosphorus": ["DAP (Diammonium Phosphate)", "SSP (Single Super Phosphate)"],
+    "potassium": ["MOP (Muriate of Potash)", "SOP (Sulphate of Potash)"],
+    "npk_boost": ["NPK 20-20-20", "NPK 12-32-16", "Urea + DAP + MOP (split schedule)"]
+  },
+  "fert_classes": ["balanced", "nitrogen", "phosphorus", "potassium", "npk_boost"]
+}

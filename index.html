@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crop Yield Prediction & Fertilizer Recommendation</title>
+  <link rel="icon" href="data:," />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-layer"></div>
+  <div class="page-shell">
+    <header class="hero">
+      <p class="eyebrow">Smart Agriculture Toolkit</p>
+      <h1>Crop Yield Prediction & Fertilizer Recommendation</h1>
+      <p class="hero-copy">
+        Enter crop, climate, and soil inputs to estimate yield and generate balanced nutrient suggestions.
+      </p>
+      <p id="jsLoadStatus" class="status-pill">JavaScript status: not loaded.</p>
+    </header>
+
+    <main class="layout">
+      <section class="panel input-panel">
+        <h2>Farm Inputs</h2>
+        <form id="predictForm" class="form-grid">
+          <label>
+            Crop Type
+            <select id="cropType" required>
+              <option value="">Select crop</option>
+              <option>Rice</option>
+              <option>Wheat</option>
+              <option>Maize</option>
+              <option>Sugarcane</option>
+              <option>Cotton</option>
+              <option>Potato</option>
+              <option>Soybean</option>
+              <option>Tomato</option>
+              <option>Onion</option>
+              <option>Chili</option>
+              <option>Groundnut</option>
+              <option>Banana</option>
+              <option>Millet</option>
+              <option>Barley</option>
+            </select>
+          </label>
+
+          <label>
+            Land Area (hectares)
+            <input id="area" type="number" step="0.1" min="0.1" required />
+          </label>
+
+          <label>
+            Rainfall (mm)
+            <input id="rainfall" type="number" min="0" required />
+          </label>
+
+          <label>
+            Temperature (C)
+            <input id="temperature" type="number" step="0.1" required />
+          </label>
+
+          <label>
+            Soil Nitrogen (N)
+            <input id="nitrogen" type="number" min="0" required />
+          </label>
+
+          <label>
+            Soil Phosphorus (P)
+            <input id="phosphorus" type="number" min="0" required />
+          </label>
+
+          <label>
+            Soil Potassium (K)
+            <input id="potassium" type="number" min="0" required />
+          </label>
+
+          <button id="submitBtn" type="submit">Predict & Recommend</button>
+        </form>
+      </section>
+
+      <section class="panel output-panel">
+        <h2>Results</h2>
+        <div id="placeholder" class="placeholder">Submit the form to generate predictions.</div>
+        <div id="results" class="results hidden">
+          <div class="card highlight">
+            <h3>Estimated Yield</h3>
+            <p id="yieldPerHectare" class="metric"></p>
+            <p id="totalYield"></p>
+          </div>
+
+          <div class="card">
+            <h3>Fertilizer Recommendation</h3>
+            <p id="fertilizerDose"></p>
+            <p id="fertilizerNames"></p>
+            <p id="fertilizerHint" class="hint"></p>
+          </div>
+
+          <div class="card">
+            <h3>Advisory</h3>
+            <ul id="advisoryList"></ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>This tool is decision support. Validate final plans with local agronomy experts.</p>
+    </footer>
+  </div>
+  <script>window.__scriptLoadError=false;</script>
+  <script src="./script.js" defer onerror="window.__scriptLoadError=true; var el=document.getElementById('jsLoadStatus'); if(el){el.textContent='JavaScript status: failed to load script.js';} console.error('Failed to load script.js');"></script>
+</body>
+</html>
